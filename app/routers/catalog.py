@@ -3,6 +3,7 @@ from sqlalchemy.orm import Session
 
 from app.core.deps import get_current_user
 from app.db.session import get_db
+from app.models import User
 from app.schemas.transport import BusOut, RouteOut, StopOut
 
 router = APIRouter(tags=["catalog"], dependencies=[Depends(get_current_user)])
@@ -31,11 +32,13 @@ def list_stops(db: Session = Depends(get_db)):
 
 
 @router.get("/buses", response_model=list[BusOut])
-def list_buses(db: Session = Depends(get_db)):
-    """Each bus with location, isLive and etas."""
+def list_buses(user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    """Each bus with location, isLive, tripActive and etas. Use bus_to_out(db, bus, user)."""
     pass
 
 
 @router.get("/buses/{bus_id}", response_model=BusOut)
-def get_bus(bus_id: int, db: Session = Depends(get_db)):
+def get_bus(bus_id: int, user: User = Depends(get_current_user), db: Session = Depends(get_db)):
+    """Also sets approaching=True if the bus is live and near a stop this student subscribed to.
+    The app polls this as a fallback when the socket drops, so alerts are not lost."""
     pass

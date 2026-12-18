@@ -10,9 +10,14 @@ def room_for(bus_id: int) -> str:
     return f"bus:{bus_id}"
 
 
+def user_room(user_id: int) -> str:
+    return f"user:{user_id}"
+
+
 @sio.event
 async def connect(sid, environ, auth):
-    """Read auth['token'], verify the JWT, reject (return False) if invalid."""
+    """Read auth['token'], verify the JWT, reject (return False) if invalid.
+    Then join this client to its own room: await sio.enter_room(sid, user_room(user_id))."""
     pass
 
 
@@ -43,5 +48,5 @@ async def emit_trip_status(bus_id: int, status: str) -> None:
 
 
 async def emit_approaching(user_id: int, payload: dict) -> None:
-    """Emit 'bus:approaching' to one student (use a per-user room joined on connect)."""
+    """Emit 'bus:approaching' to user_room(user_id) only."""
     pass

@@ -42,6 +42,8 @@ class BusOut(CamelModel):
     route_id: int | None
     location: LocationOut | None
     is_live: bool  # computed by the SERVER (location under LIVE_SECONDS old)
+    trip_active: bool  # has an open trip. location + not trip_active = "trip ended"
+    approaching: bool = False  # for the REQUESTING student: live bus near one of their subscribed stops
     etas: list[EtaOut] = []
 
 
@@ -74,3 +76,9 @@ class FeedbackOut(CamelModel):
     bus_number: str
     driver_id: int | None
     driver_name: str | None
+    
+class FeedbackPage(CamelModel):
+    items: list[FeedbackOut]
+    total: int
+    page: int
+    page_size: int

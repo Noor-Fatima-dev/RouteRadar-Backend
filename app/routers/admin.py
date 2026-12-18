@@ -5,10 +5,10 @@ from app.core.deps import require_role
 from app.db.session import get_db
 from app.models.enums import Role
 from app.schemas.admin import (
-    BusCreate, BusUpdate, OverviewOut, RouteCreate, RouteUpdate, StopCreate, StopUpdate, UserCreate, UserUpdate,
+    AdminBusOut, BusCreate, BusUpdate, OverviewOut, RouteCreate, RouteUpdate, StopCreate, StopUpdate, UserCreate, UserUpdate,
 )
 from app.schemas.auth import UserOut
-from app.schemas.transport import FeedbackOut, RouteOut, StopOut
+from app.schemas.transport import FeedbackPage, RouteOut, StopOut
 
 router = APIRouter(prefix="/admin", tags=["admin"], dependencies=[Depends(require_role(Role.admin))])
 
@@ -43,18 +43,18 @@ def delete_user(user_id: int, db: Session = Depends(get_db)):
 
 
 # ----- buses -----
-@router.get("/buses", response_model=list[dict])
+@router.get("/buses", response_model=list[AdminBusOut])
 def list_buses(db: Session = Depends(get_db)):
     pass
 
 
-@router.post("/buses", status_code=201)
+@router.post("/buses", response_model=AdminBusOut, status_code=201)
 def create_bus(body: BusCreate, db: Session = Depends(get_db)):
     """409 on a duplicate number or plate."""
     pass
 
 
-@router.patch("/buses/{bus_id}")
+@router.patch("/buses/{bus_id}", response_model=AdminBusOut)
 def update_bus(bus_id: int, body: BusUpdate, db: Session = Depends(get_db)):
     pass
 
@@ -110,7 +110,7 @@ def delete_route(route_id: int, db: Session = Depends(get_db)):
 
 
 # ----- feedback (read-only) -----
-@router.get("/feedback", response_model=list[FeedbackOut])
+@router.get("/feedback", response_model=FeedbackPage)
 def list_feedback(
     kind: str | None = None,
     driver_id: int | None = Query(default=None, alias="driverId"),
@@ -120,5 +120,5 @@ def list_feedback(
     page_size: int = Query(default=8, alias="pageSize"),
     db: Session = Depends(get_db),
 ):
-    """Newest first. Admins only: this is private student data."""
+    """Newest first. Admins only: this is private student data. Returns {items, total, page, pageSize}."""
     pass

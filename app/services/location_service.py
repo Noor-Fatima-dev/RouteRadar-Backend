@@ -21,6 +21,7 @@ def save_location(db: Session, trip: Trip, bus: Bus, payload: LocationIn) -> Non
     pass
 
 
-def bus_to_out(db: Session, bus: Bus):
-    """Build a BusOut: location, is_live and etas (see eta_service)."""
+def bus_to_out(db: Session, bus: Bus, user=None):
+    """Build a BusOut: location, is_live, trip_active (open trip exists), etas (see eta_service).
+    If user is given, also set approaching (live + within APPROACH_RADIUS_M of one of their subscribed stops)."""
     pass

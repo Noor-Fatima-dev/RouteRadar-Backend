@@ -31,6 +31,14 @@ class BusUpdate(CamelModel):
     plate: str | None = None
     route_id: int | None = None
 
+class AdminBusOut(CamelModel):
+    id: int
+    number: str
+    plate: str
+    route_id: int | None
+    route_name: str | None
+    driver_name: str | None  # driver of the active trip, if any
+    trip_active: bool
 
 class StopCreate(CamelModel):
     name: str
