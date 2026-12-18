@@ -1,0 +1,420 @@
+[
+  {
+    "number": 1,
+    "name": "Rangers Headquarters",
+    "stops": [
+      "Gourmet Bakers",
+      "Askari Flats 10",
+      "Jora Pul",
+      "Murghi Khana",
+      "Askari Flats 9",
+      "Saddar Gol Chakkar",
+      "Chucha Nahar",
+      "Mughalpura",
+      "Ram Garh",
+      "Sahu Wari",
+      "Shalimar Hospital",
+      "Shalimar Chowk",
+      "UET"
+    ]
+  },
+  {
+    "number": 2,
+    "name": "Jallo Mor Harbanspura",
+    "stops": [
+      "Sukh Nahar",
+      "Wahga Gujran",
+      "Jallo Mor",
+      "Bata Pur",
+      "Ring Road",
+      "Harbanspura",
+      "Taj Bagh Pul",
+      "Naya Pul",
+      "Lal Pul",
+      "Mughalpura",
+      "Shalimar Chowk",
+      "UET"
+    ]
+  },
+  {
+    "number": 3,
+    "name": "Defence (DHA)",
+    "stops": [
+      "Ghazi Chowk",
+      "Defence T Block",
+      "Ghazi Road",
+      "Total Petrol Pump",
+      "S Block",
+      "Gornish",
+      "K Block",
+      "Bhatta Chowk",
+      "Lalik Jan Chowk",
+      "Bilal Stop",
+      "P Block",
+      "National Hospital Market",
+      "Masjid Chowk",
+      "Ghazi Chowk Signal",
+      "Defence Mor",
+      "Nadeem Chowk",
+      "Tufail Road",
+      "Gora Qabristan",
+      "Bami Road",
+      "UET"
+    ]
+  },
+  {
+    "number": 4,
+    "name": "RA Bazar Walton Road",
+    "stops": [
+      "Nadirabad",
+      "RA Bazar",
+      "Nadeem Chowk",
+      "Walton Workshop Stop",
+      "Main Walton",
+      "Bank Stop",
+      "Defence Mor",
+      "Cavalry Ground",
+      "Shami Road",
+      "Fortress Stadium",
+      "Zafar Ali Road",
+      "Mall Road Pul",
+      "Nahar",
+      "Dharampura",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 5,
+    "name": "Hamdard Chowk Route",
+    "stops": [
+      "Hamdard Chowk",
+      "Pindi Stop",
+      "Model Town Link Road",
+      "A Block Stand",
+      "Dhobi Ghat",
+      "DPS",
+      "Model Town Mor",
+      "Gaddafi Stadium",
+      "Ferozepur Road",
+      "Pul Nahar",
+      "Ferozepur Road (2)",
+      "Dharampura",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 6,
+    "name": "Green Town Route",
+    "stops": [
+      "Choras Tinki",
+      "Umar Chowk",
+      "Riaz Chowk",
+      "Sadiq Chowk",
+      "Girja Chowk",
+      "Karim Chowk",
+      "Model Town D Block",
+      "Club Chowk",
+      "Model Town Mor",
+      "Ferozepur Road",
+      "Nahar Pul",
+      "Dharampura",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 7,
+    "name": "Nishtar Colony General Hospital",
+    "stops": [
+      "Nishtar Colony",
+      "Atari Darbar",
+      "Chungi Amar Sidhu",
+      "General Hospital",
+      "Qainchi",
+      "Phatak",
+      "Gulab Devi",
+      "Naseerabad",
+      "Kalma Chowk",
+      "Firdous Market",
+      "Mini Market",
+      "MM Alam Road",
+      "FC College",
+      "Pul Nahar",
+      "Dharampura",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 8,
+    "name": "Jinnah Hospital",
+    "stops": [
+      "Shaukat Khanum Hospital",
+      "Shadiwal Chowk",
+      "Mian Plaza",
+      "Allah Hoo Chowk",
+      "Shauq Chowk",
+      "Jinnah Hospital",
+      "Faisal Town Mor",
+      "Barkat Market",
+      "Kalma Chowk",
+      "Liberty Gol Chakkar",
+      "Main Boulevard",
+      "Hafeez Center",
+      "Main Market",
+      "Siddiq Trade Center",
+      "Pul Nahar",
+      "Jail Road",
+      "Dharampura",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 9,
+    "name": "WAPDA Town",
+    "stops": [
+      "WAPDA Town Gol Chakkar",
+      "Abu Bakar Gol Chakkar",
+      "Shaukat Khanum",
+      "Shauq Chowk",
+      "Shah Di Khoi",
+      "Canal Road",
+      "Dharampura",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 10,
+    "name": "Ghazi Chowk",
+    "stops": [
+      "Ghazi Chowk",
+      "Butt Chowk",
+      "Qadri Chowk",
+      "Khokhar Chowk",
+      "Muhammad Ali Chowk",
+      "College Road",
+      "Akbar Chowk",
+      "Barkat Market",
+      "New Campus",
+      "Nahar Pul Canal",
+      "Dharampura",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 11,
+    "name": "Akbar Chowk Route",
+    "stops": [
+      "Akbar Chowk",
+      "Nisbat Park",
+      "Kothenwali Flat",
+      "Faisal Town Mor",
+      "Barkat Market",
+      "Campus Pul",
+      "Bhikhiwal",
+      "Wahdat Road",
+      "Ferozepur Road",
+      "Shama Chowk",
+      "Shimla Pahari",
+      "UET"
+    ]
+  },
+  {
+    "number": 12,
+    "name": "Doctors Hospital",
+    "stops": [
+      "Piyala Mor Nahar",
+      "Mughal Eye Hospital",
+      "Expo Center",
+      "Khokhar Chowk",
+      "J1 Market",
+      "Doctors Hospital",
+      "New Campus Canal Road",
+      "Dharampura",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 13,
+    "name": "Mustafaabad Wahdat Road",
+    "stops": [
+      "Mustafaabad Town",
+      "Karim Market",
+      "Sikandar Block",
+      "Raza Block",
+      "Science College",
+      "Bank Stop",
+      "Ferozepur Road",
+      "Ichhra",
+      "Shama",
+      "Shadman Market",
+      "China Chowk",
+      "Governor House",
+      "Shimla Pahari",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 14,
+    "name": "Dubai Chowk, Liaqat Chowk",
+    "stops": [
+      "Tinki Stop",
+      "Dubai Chowk",
+      "Kali Kothi",
+      "Scheme Mor",
+      "Barazar",
+      "Liaqat Chowk",
+      "Yateem Khana Chowk",
+      "Samanabad Mor",
+      "Chauburji",
+      "Jain Mandir",
+      "AG Office",
+      "McLeod Road",
+      "Shimla Pahari",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 15,
+    "name": "Allama Iqbal Town",
+    "stops": [
+      "Akbari Store",
+      "Dubai Chowk",
+      "Kharak Stop",
+      "Scheme Mor",
+      "Yateem Khana",
+      "Samanabad Mor",
+      "Chauburji",
+      "Rivaz Garden",
+      "Secretariat",
+      "GPO",
+      "McLeod Road",
+      "Shimla Pahari",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 16,
+    "name": "Thokar Niaz Baig EME Colony",
+    "stops": [
+      "Thokar Niaz Baig",
+      "Canal Road",
+      "EME Colony",
+      "Shahpur Kanjran",
+      "Multan Road",
+      "Canal View Colony",
+      "Hanjarwal",
+      "Mansoora",
+      "Multan Chungi",
+      "Awan Town",
+      "Kharak Nala",
+      "Karim Market",
+      "Wahdat Road",
+      "Ferozepur Road Nahar",
+      "Dharampura",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 17,
+    "name": "Gulshan-e-Ravi Bakkar Mandi",
+    "stops": [
+      "Samanabad Mor",
+      "Gulshan-e-Ravi Main Road",
+      "Bund Road",
+      "Babu Sabu",
+      "Bakkar Mandi",
+      "Chowk Yateem Khana",
+      "Samanabad Mor (2)",
+      "Mandir Stop",
+      "Garden Building",
+      "Jain Mandir",
+      "AG Office",
+      "McLeod Road",
+      "Shimla Pahari",
+      "UET"
+    ]
+  },
+  {
+    "number": 18,
+    "name": "Samanabad Route",
+    "stops": [
+      "Pehla Gol Chakkar",
+      "Doosra Gol Chakkar",
+      "Chaudhry Colony",
+      "Shabab Chowk",
+      "Pakki Bhatti",
+      "Poonch Road",
+      "Qartaba Chowk",
+      "Ganga Ram Hospital",
+      "Charing Cross",
+      "Shimla Pahari",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 19,
+    "name": "Islampura",
+    "stops": [
+      "Bada Sanda",
+      "Islampura Bazar",
+      "Neeli Bar Chowk",
+      "Peoples House Secretariat",
+      "Sanat Nagar",
+      "Ghora Hospital",
+      "GC College",
+      "Mall Road",
+      "Alhamra Hall",
+      "Garhi Shahu",
+      "UET"
+    ]
+  },
+  {
+    "number": 20,
+    "name": "Begum Kot Shahdara",
+    "stops": [
+      "Begum Kot",
+      "Shahdara Mor",
+      "Batti Chowk",
+      "Minar-e-Pakistan",
+      "Lari Adda",
+      "Ek Moria",
+      "Station",
+      "Pauriyan",
+      "Cooper Store",
+      "UET"
+    ]
+  },
+  {
+    "number": 21,
+    "name": "Rahim Town",
+    "stops": [
+      "Kasha Bagh",
+      "Ravi Bund Road",
+      "Rachna Town",
+      "Imamia Colony",
+      "Barkat Town",
+      "Shahdara Station",
+      "Batti Chowk",
+      "Yadgar",
+      "Data Darbar",
+      "Bhatti Darwaza",
+      "Crown Adda",
+      "Ek Moria",
+      "Station",
+      "Pauriyan",
+      "UET"
+    ]
+  }
+]
